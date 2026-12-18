@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-def main() -> None:
+if __name__ == "__main__":
     name: str = "Rose"
     height: int = 25
     age: int = 30
@@ -10,7 +10,3 @@ def main() -> None:
     print(f"Age: {age} days")
     print()
     print("=== End of Program ===")
-
-
-if __name__ == "__main__":
-    main()
