@@ -10,13 +10,13 @@ class Plant:
         print(f"{self.name}: {self.height}cm, {self.day} days old")
 
     def grow(self) -> None:
-        height_0: float = self.height
+        starting_height: float = self.height
         for i in range(1, 8):
             self.height = round(self.height + 0.8, 1)
             self.age()
             print(f"=== Day {i} ===")
             self.show()
-        print(f"Growth this week: {round(self.height - height_0, 1)}cm")
+        print(f"Growth this week: {round(self.height - starting_height, 1)}cm")
 
     def age(self) -> None:
         self.day += 1
