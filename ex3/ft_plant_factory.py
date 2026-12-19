@@ -21,6 +21,18 @@ class Plant:
     def age(self) -> None:
         self.day += 1
 
+    def set_height(self, new_height: float) -> None:
+        self.height = new_height
+
+    def set_age(self, new_age: int) -> None:
+        self.day = new_age
+
+    def get_height(self) -> float:
+        return self.height
+
+    def get_age(self) -> int:
+        return self.day
+
 
 def main() -> None:
     print("=== Garden Factory Output ===")
