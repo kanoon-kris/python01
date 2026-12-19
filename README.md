@@ -8,3 +8,4 @@
 **Why is using `if __name__ == "__main__":` line important?**
 **How does import work in Python**
 **What is `__name__`?**
+**What is static method and how does the decorator work in general?**
