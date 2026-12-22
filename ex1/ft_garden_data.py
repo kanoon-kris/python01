@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 
 class Plant:
-    def __init__(self, name: str, height: float, day: int) -> None:
-        self.name: str = name
-        self.height: float = height
-        self.day: int = day
+    def __init__(self, name: str, height: float, age: int) -> None:
+        self._name: str = name
+        self._height: float = height
+        self._age: int = age
 
     def show(self) -> None:
-        print(f"{self.name}: {self.height}cm, {self.day} days old")
+        print(f"{self._name}: {self._height}cm, {self._age} days old")
 
 
 def main() -> None:
