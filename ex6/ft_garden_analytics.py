@@ -38,14 +38,14 @@ class Plant:
         self._stat.count_show()
 
     def grow(self, new_height: float | None = None) -> None:
-        if new_height:
+        if new_height is not None:
             self.set_height(new_height)
         else:
             self._height += self._growth_rate
         self._stat.count_grow()
 
     def age(self, new_age: int | None = None) -> None:
-        if new_age:
+        if new_age is not None:
             self.set_age(new_age)
         else:
             self._age += 1
@@ -119,12 +119,7 @@ class Tree(Plant):
             self._shade = 0
 
         def display(self) -> None:
-            print(
-                f"Stats: {self._grow} grow, {self._age} age, {self._show} show"
-            )
-            print(f" {self._shade} shade")
-
-        def display_shade_stat(self) -> None:
+            super().display()
             print(f" {self._shade} shade")
 
         def count_shade(self) -> None:
